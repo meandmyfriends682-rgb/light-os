@@ -89,7 +89,7 @@ Version 0.x — Initial Development
   - Better device support
   - Improved boot reliability
 
-- 0.7 — Customization
+-✅ 0.7 — Customization
   
   - Custom boot logo
   - System configuration
