@@ -13,7 +13,6 @@ Features
 
 - Lightweight Linux system
 - Linux kernel
-- BusyBox 1.37
 - x86_64 architecture
 - RAM-based root filesystem
 - UEFI boot support
@@ -95,7 +94,7 @@ Version 0.x — Initial Development
   - System configuration
   - Custom themes and appearance
 
-- 0.8 — Xfce Desktop Edition
+-✅ 0.8 — Xfce Desktop Edition
   
   - Optional Xfce desktop
   - Thunar file manager
